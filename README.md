@@ -18,6 +18,8 @@
 
 ## Карты · Контакты компаний в Excel и CSV
 
+[Tentek Maps · 2GIS & Yandex Maps MCP](https://github.com/kaicex/tentek-maps) — поиск компаний в Claude и Codex. Для беты нужен парсер 2ГИС 1.13+ или Яндекс Карт 1.2+.
+
 <table>
 <tr><td width="38%"><a href="https://github.com/kaicex/2gis-parser"><img width="340" src="https://raw.githubusercontent.com/kaicex/2gis-parser/main/assets/cover.png" alt="Парсер 2ГИС"></a></td><td><a href="https://github.com/kaicex/2gis-parser"><b>Парсер 2ГИС</b></a><br>Собрать контакты из 2ГИС<br><sub>Export 2GIS search results</sub><br><br><a href="https://github.com/kaicex/2gis-parser">Инструкция · Setup →</a></td></tr>
 <tr><td width="38%"><a href="https://github.com/kaicex/yandex-maps-parser"><img width="340" src="https://raw.githubusercontent.com/kaicex/yandex-maps-parser/main/assets/cover.png" alt="Парсер Яндекс Карт"></a></td><td><a href="https://github.com/kaicex/yandex-maps-parser"><b>Парсер Яндекс Карт</b></a><br>Выгрузить филиалы с Яндекс Карт<br><sub>Export Yandex Maps listings</sub><br><br><a href="https://github.com/kaicex/yandex-maps-parser">Инструкция · Setup →</a></td></tr>
